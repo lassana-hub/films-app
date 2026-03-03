@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+      font-family: "Roboto", sans-serif;
+}
+.logo{
+  width: 170px;
+
+}
+.container{
+  width: 1350px; 
+  margin: 0 auto;
+  
+}
+.title{
+  width: 1350px; 
+  margin: 0 auto;
+  background-color: black;
+
+}
+h2{
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  margin: 20px 0;
+}
+
+.movies {
+  display: flex;
+  overflow: scroll;
+}
+.image {
+width: 220px;
+height: 130px;
+margin-right: 10px;
+object-fit: cover;
+}
+
+.movies::-webkit-scrollbar {
+    display: none;
+}
